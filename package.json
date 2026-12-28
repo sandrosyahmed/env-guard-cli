@@ -1,0 +1,19 @@
+{
+  "name": "env-guard-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency secret & API key leak scanner for pre-commit hooks and CI pipelines.",
+  "type": "module",
+  "bin": {
+    "env-guard": "./bin/env-guard.mjs"
+  },
+  "scripts": {
+    "scan": "node ./bin/env-guard.mjs .",
+    "test": "node --test"
+  },
+  "keywords": ["security", "secrets", "pre-commit", "ci", "devsecops", "cli"],
+  "author": "sandrosyahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
